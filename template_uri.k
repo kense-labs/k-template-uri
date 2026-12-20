@@ -1,7 +1,7 @@
 namespace template_uri;
 
 import std;
-import .internal.core;
+import .internal.template_uri_core;
 
 struct UriOut {
     uri:        u8[..255] = "",
@@ -42,11 +42,11 @@ fn expand_uri(tpl: const u8[:], var_name: const u8[:], var_val: const u8[:], out
             if name == var_name && var_val.len > 0 {
                 if op == 47 {
                     buf.push(47);
-                    core::append_pct_encoded(buf, var_val, false);
+                    template_uri_core::append_pct_encoded(buf, var_val, false);
                 } else if op == 43 {
-                    core::append_pct_encoded(buf, var_val, true);
+                    template_uri_core::append_pct_encoded(buf, var_val, true);
                 } else {
-                    core::append_pct_encoded(buf, var_val, false);
+                    template_uri_core::append_pct_encoded(buf, var_val, false);
                 }
                 exps += 1;
             }

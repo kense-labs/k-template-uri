@@ -1,4 +1,4 @@
-namespace core;
+namespace template_uri_core;
 
 import std;
 
