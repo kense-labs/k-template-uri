@@ -1,6 +1,6 @@
 # k-template-uri
 
-K0369 · 地址模板 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0369 · 地址模板 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 RFC 6570 URI 模板展开器，支持简单展开 {var}、保留展开 {+var}、路径段 {/var} 与百分号编码，拒绝未闭合花括号与非法操作符。
 
@@ -11,7 +11,7 @@ RFC 6570 URI 模板展开器，支持简单展开 {var}、保留展开 {+var}、
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import template_uri;`：
 
 ```sh
-k add kense-labs/k-template-uri --version "^0.1.0"
+k add kense-labs/k-template-uri --version "^0.1.1"
 k lock
 k audit
 ```
