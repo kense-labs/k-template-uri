@@ -23,9 +23,9 @@ fn expand_uri(tpl: const u8[:], var_name: const u8[:], var_val: const u8[:], out
 
     while p < tpl.len {
         if tpl[p] == 123 {
-            let rel = find(tpl[p + 1..], "}");
+            let rel = find(template_uri_core::_k_sub(tpl[..], p + 1, tpl.len), "}");
             if rel <= 0 { return 1; }
-            let expr = tpl[p + 1..p + 1 + rel];
+            let expr = template_uri_core::_k_sub(tpl[..], p + 1, p + 1 + rel);
             p = p + 2 + rel;
             var op: u8 = 0;
             var name = expr;
